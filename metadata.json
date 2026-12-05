@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Sales",
+  "description": "AI-powered B2B sales chatbot workbench with live streaming conversations, automated lead qualification, product catalog grounding, and pipeline management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
